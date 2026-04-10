@@ -1,0 +1,19 @@
+.card {
+  padding: 8px;
+  text-align: center;
+  border: 1px solid black;
+  color: white;
+  background: gray;
+}
+
+.card img {
+  height: 80px;
+}
+
+.nivel-Fresh { background: cyan; }
+.nivel-InTraining { background: lime; }
+.nivel-Rookie { background: aqua; }
+.nivel-Champion { background: violet; }
+.nivel-Ultimate { background: tomato; }
+.nivel-Mega { background: orange; }
+.nivel-Armor { background: gold; }
